@@ -1,0 +1,537 @@
+Tue Oct 28 08:24:56 2025 [14640][1][SECURITY] OutboundEmail::checkSavePermissions - not logged in - skipping check
+Tue Oct 28 08:24:57 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID 1, boolean given
+Tue Oct 28 08:24:57 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:29 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_jim_id, boolean given
+Tue Oct 28 08:25:29 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:30 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_sarah_id, boolean given
+Tue Oct 28 08:25:30 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:30 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_sally_id, boolean given
+Tue Oct 28 08:25:30 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:31 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_max_id, boolean given
+Tue Oct 28 08:25:31 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:31 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_will_id, boolean given
+Tue Oct 28 08:25:31 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:25:32 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID seed_chris_id, boolean given
+Tue Oct 28 08:25:32 2025 [14640][1][FATAL] Email address save error
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 08:28:56 2025 [14640][1][SECURITY] Log file extension can't be blank.
+Wed Oct 29 05:42:12 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin failed
+Wed Oct 29 05:42:12 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Wed Oct 29 05:42:19 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin failed
+Wed Oct 29 05:42:19 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Wed Oct 29 05:42:22 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin failed
+Wed Oct 29 05:42:22 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Wed Oct 29 05:42:41 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin123 failed
+Wed Oct 29 05:42:41 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin123]
+Wed Oct 29 05:42:43 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin123 failed
+Wed Oct 29 05:42:43 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[2], ip[::1], username[admin123]
+Wed Oct 29 05:44:59 2025 [14640][1][FATAL] Error: Module Administrator does not exist.
+Wed Oct 29 08:54:04 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 09:02:57 2025 [14640][1][FATAL] OAuthAuthorizationService::hasConnectionTokenExpired | expires_in not set
+Wed Oct 29 09:29:15 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 09:32:39 2025 [14640][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Wed Oct 29 09:32:39 2025 [14640][1][SECURITY] Setting logger_file_ext to '.log'.
+Wed Oct 29 09:32:39 2025 [14640][1][SECURITY] Setting logger_file_name to ''.
+Wed Oct 29 09:32:39 2025 [14640][1][SECURITY] Log file extension can't be blank.
+Wed Oct 29 09:43:25 2025 [14640][1][FATAL] OAuthAuthorizationService::hasConnectionTokenExpired | expires_in not set
+Wed Oct 29 09:44:39 2025 [14640][1][FATAL] OAuthAuthorizationService::hasConnectionTokenExpired | expires_in not set
+Wed Oct 29 09:46:43 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 09:47:12 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:01:37 2025 [14640][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:02:56 2025 [14640][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:03:58 2025 [14640][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:05:17 2025 [14640][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:16:18 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Wed Oct 29 10:20:21 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 10:24:57 2025 [14640][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to imap.gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:143\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to imap.gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:28:33 2025 [14640][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to imap.gmail.com:143: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond"
+Wed Oct 29 10:31:08 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Wed Oct 29 10:31:53 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:31:53 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:32:08 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:32:08 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:32:21 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 10:32:21 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:26:46 2025 [14640][1][FATAL] Class Connectors does not exist, unable to rename.
+Wed Oct 29 11:26:46 2025 [14640][1][FATAL] Class Version does not exist, unable to rename.
+Wed Oct 29 11:26:47 2025 [14640][1][FATAL] Class CustomFields does not exist, unable to rename.
+Wed Oct 29 12:00:03 2025 [14640][1][FATAL] User update error: Temp User is not retrieved at ID 572a611e-48d7-ab70-8be0-6902010f1618, boolean given
+Wed Oct 29 12:00:03 2025 [14640][1][FATAL] Email address save error
+Wed Oct 29 12:01:03 2025 [14640][-none-][FATAL] SECURITY: User authentication for admin failed
+Wed Oct 29 12:01:03 2025 [14640][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Thu Oct 30 05:37:28 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Thu Oct 30 05:38:54 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:38:54 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:11 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:11 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:25 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:25 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:41 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:41 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:54 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:39:54 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:08 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:08 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:22 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:22 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:35 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:35 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:48 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:40:48 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:02 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:02 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:12 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Thu Oct 30 05:41:12 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:12 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:14 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:14 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:16 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:16 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:41:30 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Thu Oct 30 05:41:39 2025 [14640][1][FATAL] An Imap error detected: "IMAP close error"
+Thu Oct 30 05:42:10 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 05:42:10 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 08:11:09 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Thu Oct 30 08:11:09 2025 [14640][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:33:39 2025 [7892][-none-][FATAL] SECURITY: User authentication for admin failed
+Mon Nov  3 12:33:39 2025 [7892][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Mon Nov  3 12:33:45 2025 [7892][-none-][FATAL] SECURITY: User authentication for admin failed
+Mon Nov  3 12:33:45 2025 [7892][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Mon Nov  3 12:34:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:34:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:38:50 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:38:50 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:40:20 2025 [7892][1][FATAL] No from address defined
+Tue Nov  4 04:54:16 2025 [7892][-none-][FATAL] SECURITY: User authentication for admin failed
+Tue Nov  4 04:54:16 2025 [7892][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Tue Nov  4 04:58:36 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 04:58:36 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 05:00:24 2025 [7892][1][FATAL] No from address defined
+Tue Nov  4 05:01:42 2025 [7892][1][FATAL] No from address defined
+Tue Nov  4 05:33:37 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 05:33:37 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:38:54 2025 [7892][1][FATAL] Mysqli_query failed.
+Tue Nov  4 08:38:54 2025 [7892][1][FATAL]  Query Failed: SELECT date_modified FROM outbound_email WHERE id='eedbd622-8540-52a7-1dbe-69007d82300b' AND modified_user_id != '1' AND (modified_user_id != '' OR date_modified > ''): MySQL error 1525: Incorrect DATETIME value: ''
+Tue Nov  4 08:39:02 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:02 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:39:04 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 08:41:20 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:20 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 08:41:21 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 09:02:14 2025 [7892][1][FATAL] error loading relationship project_resource
+Tue Nov  4 09:02:14 2025 [7892][1][FATAL] error loading relationship am_projecttemplates_resources
+Tue Nov  4 09:02:14 2025 [7892][1][FATAL] error loading relationship project_resource
+Tue Nov  4 09:02:14 2025 [7892][1][FATAL] error loading relationship am_projecttemplates_resources
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: Bounce Handling Account"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:33:35 2025 [7892][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=\/notls\/novalidate-cert\/secure}INBOX"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: Bounce Handling Account"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:35:13 2025 [7892][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {vainano123@gmail.com:143\/service=\/notls\/novalidate-cert\/secure}INBOX"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 09:37:05 2025 [7892][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Could not connect to gmail.com:143: No connection could be made because the target machine actively refused it"
+Tue Nov  4 09:39:12 2025 [7892][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 09:39:26 2025 [7892][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 09:39:36 2025 [7892][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 09:39:45 2025 [7892][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 09:39:52 2025 [7892][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 10:00:50 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:50 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:00:52 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 10:05:38 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:38 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 10:05:39 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 11:55:12 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:12 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 11:55:14 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 12:08:13 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:13 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/tls\/ssl\/secure}INBOX"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: vainano123@gmail.com"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "ImapHandler:open: 32768"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: [AUTHENTICATIONFAILED] Invalid credentials (Failure)"
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 12:08:14 2025 [7892][1][FATAL] Couldn't connect to mail server id: 6a18d9a9-368d-3419-b93c-6901e9716f05
+Tue Nov  4 12:13:35 2025 [7892][1][FATAL] Email address save error
+Tue Nov  4 12:23:44 2025 [7892][1][FATAL] Email address save error
+Tue Nov  4 12:24:25 2025 [7892][1][FATAL] Email address save error
+Tue Nov  4 12:25:02 2025 [7892][1][FATAL] Email address save error
+Tue Nov  4 12:25:35 2025 [7892][1][FATAL] Email address save error
+Tue Nov  4 13:25:22 2025 [7892][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin123]
+Tue Nov  4 13:32:57 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Tue Nov  4 13:32:57 2025 [7892][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Nov  5 10:03:02 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:03:02 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:04:27 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:04:27 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:04:29 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:04:30 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:04:30 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:06:43 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:06:43 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:07:58 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:07:58 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:07:59 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:07:59 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:07:59 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:07:59 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Wed Nov  5 10:08:00 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: index
+Thu Nov  6 09:52:48 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 09:52:48 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='Vaibhav Nanotkar',`date_modified`='2025-11-06 09:52:48',`modified_user_id`='1',`created_by`='1',`description`='this is the testing description',`assigned_user_id`='1',`account_type`=NULL,`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='At Post Jalalkheda, Tah Narkhed, Dist Nagpur 441301',`billing_address_city`='Nagpur',`billing_address_state`='Maharashtra',`billing_address_postalcode`='441301',`billing_address_country`='India',`rating`=NULL,`phone_office`='09307658758',`phone_alternate`=NULL,`website`='http://',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='At Post Jalalkheda, Tah Narkhed, Dist Nagpur 441301',`shipping_address_city`='Nagpur',`shipping_address_state`='Maharashtra',`shipping_address_postalcode`='441301',`shipping_address_country`='India',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '7511480a-d1f6-ca70-de20-690082f02684' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 09:52:48 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 09:52:48 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 09:53:36 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 09:53:36 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='Trait Institute Inc',`date_modified`='2025-11-06 09:53:36',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='seed_chris_id',`account_type`='Customer',`industry`='Communications',`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='345 Sugar Blvd.',`billing_address_city`='Sunnyvale',`billing_address_state`='NY',`billing_address_postalcode`='52331',`billing_address_country`='USA',`rating`=NULL,`phone_office`='(078) 970-3420',`phone_alternate`=NULL,`website`='www.salesinfo.it',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='345 Sugar Blvd.',`shipping_address_city`='Sunnyvale',`shipping_address_state`='NY',`shipping_address_postalcode`='52331',`shipping_address_country`='USA',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '3ee12a1a-c716-ba65-159f-69007eb081ae' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 09:53:36 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 09:53:36 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 09:55:14 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 09:55:14 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='Tortoise Corp',`date_modified`='2025-11-06 09:55:13',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='seed_chris_id',`account_type`='Customer',`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='67321 West Siam St.',`billing_address_city`='Persistance',`billing_address_state`='NY',`billing_address_postalcode`='61507',`billing_address_country`='USA',`rating`=NULL,`phone_office`='(781) 822-3752',`phone_alternate`=NULL,`website`='www.hrdev.com',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='67321 West Siam St.',`shipping_address_city`='Persistance',`shipping_address_state`='NY',`shipping_address_postalcode`='61507',`shipping_address_country`='USA',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '8708062c-0725-d759-3167-69007ea00e6b' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 09:55:14 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 09:55:14 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:02:15 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:02:15 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='TJ O\'Rourke Inc',`date_modified`='2025-11-06 10:02:15',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='seed_sally_id',`account_type`='Customer',`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='67321 West Siam St.',`billing_address_city`='Alabama',`billing_address_state`='CA',`billing_address_postalcode`='12890',`billing_address_country`='USA',`rating`=NULL,`phone_office`='(561) 903-0380',`phone_alternate`=NULL,`website`='www.hrinfo.name',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='67321 West Siam St.',`shipping_address_city`='Alabama',`shipping_address_state`='CA',`shipping_address_postalcode`='12890',`shipping_address_country`='USA',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '51eb5e6a-60d5-dbef-0bee-69007e4182a8' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 10:02:15 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:02:15 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:08:28 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:08:28 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='TJ O\'Rourke Inc',`date_modified`='2025-11-06 10:08:28',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='seed_sally_id',`account_type`='Customer',`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='67321 West Siam St.',`billing_address_city`='Alabama',`billing_address_state`='CA',`billing_address_postalcode`='12890',`billing_address_country`='USA',`rating`=NULL,`phone_office`='(561) 903-0380',`phone_alternate`=NULL,`website`='www.hrinfo.name',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='67321 West Siam St.',`shipping_address_city`='Alabama',`shipping_address_state`='CA',`shipping_address_postalcode`='12890',`shipping_address_country`='USA',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '51eb5e6a-60d5-dbef-0bee-69007e4182a8' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 10:08:28 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:08:28 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:08:46 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:08:46 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='TJ O\'Rourke Inc',`date_modified`='2025-11-06 10:08:46',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='seed_max_id',`account_type`='Customer',`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='1715 Scott Dr',`billing_address_city`='Santa Fe',`billing_address_state`='CA',`billing_address_postalcode`='11881',`billing_address_country`='USA',`rating`=NULL,`phone_office`='(947) 833-7548',`phone_alternate`=NULL,`website`='www.phonedev.co.jp',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='1715 Scott Dr',`shipping_address_city`='Santa Fe',`shipping_address_state`='CA',`shipping_address_postalcode`='11881',`shipping_address_country`='USA',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '3d14b712-fbb6-ceac-c3fb-69007e37a477' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 10:08:46 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:08:46 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:10:47 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:10:47 2025 [7892][1][FATAL] Error updating table: accounts: Query Failed: UPDATE accounts
+					SET `name`='Vaibhav Nanotkar',`date_modified`='2025-11-06 10:10:47',`modified_user_id`='1',`created_by`='1',`description`=NULL,`assigned_user_id`='1',`account_type`=NULL,`industry`=NULL,`annual_revenue`=NULL,`phone_fax`=NULL,`billing_address_street`='At Post Jalalkheda, Tah Narkhed, Dist Nagpur 441301',`billing_address_city`='Nagpur',`billing_address_state`='Maharashtra',`billing_address_postalcode`='441301',`billing_address_country`='India',`rating`=NULL,`phone_office`='09307658758',`phone_alternate`=NULL,`website`='http://',`ownership`=NULL,`employees`=NULL,`ticker_symbol`=NULL,`shipping_address_street`='At Post Jalalkheda, Tah Narkhed, Dist Nagpur 441301',`shipping_address_city`='Nagpur',`shipping_address_state`='Maharashtra',`shipping_address_postalcode`='441301',`shipping_address_country`='India',`parent_id`='',`sic_code`=NULL,`campaign_id`='',`account_no`=NULL
+					 WHERE  accounts.id = '7511480a-d1f6-ca70-de20-690082f02684' AND deleted=0: MySQL error 1054: Unknown column 'account_no' in 'field list'
+Thu Nov  6 10:10:47 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:10:47 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:16:46 2025 [7892][1][FATAL] calling - after account save06-11-2025 10:16:46
+Thu Nov  6 10:20:48 2025 [7892][1][FATAL] calling - after account save06-11-2025 10:20:48
+Thu Nov  6 10:20:48 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:22:34 2025 [7892][1][FATAL] calling - after account save06-11-2025 10:22:34
+Thu Nov  6 10:22:34 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:26:44 2025 [7892][1][FATAL] calling - after account save06-11-2025 10:26:44
+Thu Nov  6 10:26:44 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:31:23 2025 [7892][1][FATAL] calling - after account save25-11-06 10-31-23
+Thu Nov  6 10:31:23 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:31:24 2025 [7892][1][FATAL] calling - after account save25-11-06 10-31-24
+Thu Nov  6 10:31:24 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:33:59 2025 [7892][1][FATAL] calling - after account save25-11-06 10-33-59
+Thu Nov  6 10:33:59 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:33:59 2025 [7892][1][FATAL] calling - after account save25-11-06 10-33-59
+Thu Nov  6 10:33:59 2025 [7892][1][FATAL] Account ID -7511480a-d1f6-ca70-de20-690082f02684
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] calling - after account save25-11-06 10-34-59
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Account ID -f4197918-6c49-48fe-5d0c-690c7952156a
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL]  Query Failed: INSERT INTO accounts_cstm (id_c ,activities_c ,district_c ,hobbies_c ,jjwg_maps_address_c ,jjwg_maps_lat_c ,jjwg_maps_lng_c ,specialact_c ,state_c ,test_c ) VALUES ('f4197918-6c49-48fe-5d0c-690c7952156a' ,'sport' ,'NewDelhi' ,'^music^' ,'' ,0 ,0 ,'sport_volleyball' ,'Delhi' ,'' ): MySQL error 1062: Duplicate entry 'f4197918-6c49-48fe-5d0c-690c7952156a' for key 'accounts_cstm.PRIMARY'
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Error inserting into table: accounts: Query Failed: INSERT INTO accounts (id,name,date_entered,date_modified,modified_user_id,created_by,description,deleted,assigned_user_id,account_type,industry,annual_revenue,phone_fax,billing_address_street,billing_address_city,billing_address_state,billing_address_postalcode,billing_address_country,rating,phone_office,website,employees,shipping_address_street,shipping_address_city,shipping_address_state,shipping_address_postalcode,shipping_address_country,parent_id,campaign_id)
+					VALUES ('f4197918-6c49-48fe-5d0c-690c7952156a','Nikhil','2025-11-06 10:34:58','2025-11-06 10:34:58','1','1','',0,'1','','Banking','','','','','','','','','9978564378','http://','','','','','','','',''): MySQL error 1062: Duplicate entry 'f4197918-6c49-48fe-5d0c-690c7952156a' for key 'accounts.PRIMARY'
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:34:59 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] calling - after account save25-11-06 10-38-20
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Account ID -ed7911d1-c95f-3581-301a-690c7ab88251
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL]  Query Failed: INSERT INTO accounts_cstm (id_c ,activities_c ,district_c ,hobbies_c ,jjwg_maps_address_c ,jjwg_maps_lat_c ,jjwg_maps_lng_c ,specialact_c ,state_c ,test_c ) VALUES ('ed7911d1-c95f-3581-301a-690c7ab88251' ,'sport' ,'NewDelhi' ,'^sport^' ,'' ,0 ,0 ,'sport_volleyball' ,'Delhi' ,'' ): MySQL error 1062: Duplicate entry 'ed7911d1-c95f-3581-301a-690c7ab88251' for key 'accounts_cstm.PRIMARY'
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Error inserting into table: accounts: Query Failed: INSERT INTO accounts (id,name,date_entered,date_modified,modified_user_id,created_by,description,deleted,assigned_user_id,account_type,industry,annual_revenue,phone_fax,billing_address_street,billing_address_city,billing_address_state,billing_address_postalcode,billing_address_country,rating,phone_office,website,employees,shipping_address_street,shipping_address_city,shipping_address_state,shipping_address_postalcode,shipping_address_country,parent_id,campaign_id)
+					VALUES ('ed7911d1-c95f-3581-301a-690c7ab88251','Ram','2025-11-06 10:38:19','2025-11-06 10:38:19','1','1','',0,'1','','Banking','','','','','','','','','','http://','','','','','','','',''): MySQL error 1062: Duplicate entry 'ed7911d1-c95f-3581-301a-690c7ab88251' for key 'accounts.PRIMARY'
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 10:38:20 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Thu Nov  6 11:55:56 2025 [7892][1][FATAL] calling - after login, user login time is 25-11-06 11-55-56
+Thu Nov  6 12:14:34 2025 [7892][1][FATAL] calling - after login, user login time is 25-11-06 12-14-34
+Thu Nov  6 12:17:01 2025 [7892][1][FATAL] calling - after login, user login time is 25-11-06 12-17-01
+Thu Nov  6 12:17:01 2025 [7892][1][FATAL] calling - user logged out successfully at 06-11-2025 12:17:01
+Thu Nov  6 12:17:14 2025 [7892][1]
+[FATAL] calling - after login, user login time is 25-11-06 12-17-14
+Thu Nov  6 12:17:33 2025 [7892][1][FATAL] calling - user logged out successfully at 06-11-2025 12:17:33
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] calling - after account save25-11-06 01-00-03
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Account ID -4bb88fec-cce7-0f39-25c4-690c9b8f5ac9
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL]  Query Failed: INSERT INTO accounts_cstm (id_c ,activities_c ,district_c ,hobbies_c ,jjwg_maps_address_c ,jjwg_maps_lat_c ,jjwg_maps_lng_c ,specialact_c ,state_c ,test_c ) VALUES ('4bb88fec-cce7-0f39-25c4-690c9b8f5ac9' ,'sport' ,'NewDelhi' ,'^music^' ,'' ,0 ,0 ,'sport_volleyball' ,'Delhi' ,'' ): MySQL error 1062: Duplicate entry '4bb88fec-cce7-0f39-25c4-690c9b8f5ac9' for key 'accounts_cstm.PRIMARY'
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Mysqli_query failed.
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Error inserting into table: accounts: Query Failed: INSERT INTO accounts (id,name,date_entered,date_modified,modified_user_id,created_by,description,deleted,assigned_user_id,account_type,industry,annual_revenue,phone_fax,billing_address_street,billing_address_city,billing_address_state,billing_address_postalcode,billing_address_country,rating,phone_office,website,employees,shipping_address_street,shipping_address_city,shipping_address_state,shipping_address_postalcode,shipping_address_country,parent_id,campaign_id)
+					VALUES ('4bb88fec-cce7-0f39-25c4-690c9b8f5ac9','Shraddha Chandurkar','2025-11-06 13:00:03','2025-11-06 13:00:03','1','1','',0,'1','','Banking','','','','','','','','','9879668978','http://','','','','','','','',''): MySQL error 1062: Duplicate entry '4bb88fec-cce7-0f39-25c4-690c9b8f5ac9' for key 'accounts.PRIMARY'
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Thu Nov  6 13:00:03 2025 [7892][1][FATAL] Exception in Controller: Database failure. Please refer to suitecrm.log for details.
+Fri Nov  7 05:40:52 2025 [7892][1][FATAL] calling - user logged out successfully at 07-11-2025 05:40:52
+Fri Nov  7 05:41:17 2025 [7892][1][FATAL] calling - after login, user login time is 25-11-07 05-41-17
+Fri Nov  7 09:59:55 2025 [7892][1][FATAL] calling - after login, user login time is 25-11-07 09-59-55
+Fri Nov  7 10:34:13 2025 [7892][1][FATAL] ABCDhttp://
+Fri Nov  7 10:57:05 2025 [7892][1][FATAL] ABCDhttp://
+Fri Nov  7 11:16:41 2025 [7892][1][FATAL] ABCDhttp://
+Sun Nov  9 09:48:21 2025 [7892][1][FATAL] ABCDwww.salesvegan.info
+Sun Nov  9 09:56:57 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Sun Nov  9 09:56:57 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: MySettings
+Sun Nov  9 09:57:19 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Sun Nov  9 09:57:19 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: MySettings
+Sun Nov  9 10:02:38 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Sun Nov  9 10:02:38 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: Viewmysettings
+Sun Nov  9 10:04:04 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Sun Nov  9 10:04:04 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: MySettings
+Sun Nov  9 10:04:08 2025 [7892][1][FATAL] ABCDwww.salesvegan.info
+Mon Nov 10 05:36:38 2025 [7892][1][FATAL] ABCDwww.salesvegan.info
+Mon Nov 10 05:36:46 2025 [7892][1][FATAL] ABCDwww.salesvegan.info
+Mon Nov 10 08:30:13 2025 [7892][1][FATAL] Exception handling in C:\wamp64\www\testingCRM\include\MVC\Controller\SugarController.php:397
+Mon Nov 10 08:30:13 2025 [7892][1][FATAL] Exception in Controller: There is no action by that name: mysettings
+Mon Nov 10 08:30:47 2025 [7892][1][FATAL] ABCDwww.salesvegan.info
+Mon Nov 10 08:41:24 2025 [7892][1][FATAL] Pre - My settings
+Mon Nov 10 08:41:24 2025 [7892][1][FATAL] Disp - My settings
+Mon Nov 10 08:41:24 2025 [7892][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Mon Nov 10 08:41:24 2025 [7892][1][FATAL] []
+Mon Nov 10 08:41:24 2025 [7892][1][FATAL] 
+Mon Nov 10 09:04:59 2025 [7892][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Mon Nov 10 09:04:59 2025 [7892][1][SECURITY] Setting logger_file_ext to '.log'.
+Mon Nov 10 09:04:59 2025 [7892][1][SECURITY] Setting logger_file_name to ''.
+Mon Nov 10 09:04:59 2025 [7892][1][SECURITY] Log file extension can't be blank.
+Mon Nov 10 11:12:17 2025 [18484][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov 10 11:12:17 2025 [18484][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov 10 11:12:19 2025 [18484][1][FATAL] An Imap error detected: "IMAP search error"
+Mon Nov 10 11:12:20 2025 [18484][1][FATAL] An Imap error detected: "IMAP search error"
+Mon Nov 10 11:12:20 2025 [18484][1][FATAL] An Imap error detected: "IMAP expunge error"
+Mon Nov 10 11:14:24 2025 [19080][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov 10 11:14:24 2025 [19080][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov 10 12:36:31 2025 [19080][1][FATAL] Pre - My settings
+Mon Nov 10 12:36:31 2025 [19080][1][FATAL] Disp - My settings
+Mon Nov 10 12:36:31 2025 [19080][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => MySettings
+)
+
+Mon Nov 10 12:36:31 2025 [19080][1][FATAL] []
+Mon Nov 10 12:36:31 2025 [19080][1][FATAL] 
+Tue Nov 11 04:18:01 2025 [19080][1][FATAL] ABCDwww.salesvegan.info
+Tue Nov 11 04:18:21 2025 [19080][1][FATAL] Pre - My settings
+Tue Nov 11 04:18:21 2025 [19080][1][FATAL] Disp - My settings
+Tue Nov 11 04:18:21 2025 [19080][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Tue Nov 11 04:18:21 2025 [19080][1][FATAL] []
+Tue Nov 11 04:18:21 2025 [19080][1][FATAL] 
+Tue Nov 11 04:18:41 2025 [19080][1][FATAL] Pre - My settings
+Tue Nov 11 04:18:41 2025 [19080][1][FATAL] Disp - My settings
+Tue Nov 11 04:18:41 2025 [19080][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Tue Nov 11 04:18:41 2025 [19080][1][FATAL] []
+Tue Nov 11 04:18:41 2025 [19080][1][FATAL] 
+Tue Nov 11 04:20:09 2025 [19080][1][FATAL] Pre - My settings
+Tue Nov 11 04:20:09 2025 [19080][1][FATAL] Disp - My settings
+Tue Nov 11 04:20:09 2025 [19080][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Tue Nov 11 04:20:09 2025 [19080][1][FATAL] 
+Tue Nov 11 04:29:53 2025 [19080][1][FATAL] ABCDwww.salesvegan.info
+Tue Nov 11 05:00:01 2025 [19080][1][FATAL] ABCDwww.salesvegan.info
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL]  Query Failed: SELECT id, name, symbol, conversion_rate FROM currencies WHERE status = 'Active' and deleted = 0: MySQL error 1146: Table 'suitecrm.currencies' doesn't exist
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Unable to retrieve system settings Query Failed: SELECT category, name, value FROM config: MySQL error 1146: Table 'suitecrm.config' doesn't exist
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL]  Query Failed: SELECT id, name, symbol, conversion_rate FROM currencies WHERE status = 'Active' and deleted = 0: MySQL error 1146: Table 'suitecrm.currencies' doesn't exist
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Unable to retrieve system settings Query Failed: SELECT category, name, value FROM config: MySQL error 1146: Table 'suitecrm.config' doesn't exist
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL]  Query Failed: SELECT id, name, symbol, conversion_rate FROM currencies WHERE status = 'Active' and deleted = 0: MySQL error 1146: Table 'suitecrm.currencies' doesn't exist
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Mysqli_query failed.
+Tue Nov 11 08:54:47 2025 [19080][-none-][FATAL] Unable to retrieve system settings Query Failed: SELECT category, name, value FROM config: MySQL error 1146: Table 'suitecrm.config' doesn't exist
+Tue Nov 11 11:14:47 2025 [10860][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin123]
+Tue Nov 11 11:14:51 2025 [10860][-none-][FATAL] SECURITY: User authentication for admin123 failed
+Tue Nov 11 11:14:51 2025 [10860][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin123]
+Tue Nov 11 11:14:58 2025 [10860][1][FATAL] calling - after login, user login time is 25-11-11 11-14-58
